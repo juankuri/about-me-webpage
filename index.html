@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>About Kuri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body
+    class="d-flex justify-content-center align-items-center vh-100 bg-light"
+  >
+    <div class="container">
+      <header>
+        <div class="header-container text-center">
+          <div class="row d-flex align-items-center">
+            <div class="col text-start" id="header-name"><p>JUAN KURI</p></div>
+            <div class="col" onclick="aboutFunction()" type="button" id="header-about"><p>ABOUT</p></div>
+            <div class="col text-end" id="header-email">
+              
+              <input hidden="true" type="email-text" value="juankupa11@gmail.com" id="myInput">
+
+              <button onclick="copyFunction()" type="button" class="btn btn-secondary rounded-pill">
+                JUANKUPA11@GMAIL.COM
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0 33-23.5 56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Zm160-240v-480 480Z"/></svg>
+              </div>
+        </div>
+
+      </header>
+      <main>
+        <section class="hero-intro">
+          <div class="hero-container text-center">
+            <div class="row">
+              <div class="col" id="hero-img">
+                <img
+                  src="assets/me.png"
+                  alt="profile-picture"
+                  class="img-fluid rounded-circle"
+                />
+              </div>
+              <div class="col" id="hero-info">
+                <h1>Software Engineer Student</h1>
+                <p class="my-info">
+                  Currently at my 5th semester and bla bla bla bla bla bla .
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="portfolio-showcase">
+          <div class="container-dark">
+            <div class="projects-container text-center">
+              <div class="row">
+                <div class="col" id="image"><img src="assets/ui1.png" alt="cv-image" class="img-fluid rounded-5"></div>
+                <div class="col" id="image"><img src="assets/ui2.png" alt="" class="img-fluid rounded-5"></div>
+                <div class="col" id="image"><img src="assets/ui3.png" alt="" class="img-fluid rounded-5"></div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+      </main>
+
+      <footer class="text-center py-4">
+        <div class="footer-container">
+          <p class="mb-0">&copy; 2025 Juan Kuri. All rights reserved.</p>
+        </div>
+      </footer>
+
+    </div>
+    
+    <script src="functions.js">    </script>
+  </body>
+</html>

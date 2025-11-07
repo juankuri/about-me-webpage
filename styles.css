@@ -1,0 +1,162 @@
+:root {
+  /* --primary-color: rgb(93, 0, 24); */
+  --primary-color: #db6b1a;
+  --secondary-color: #DD8A44;
+  /* --secondary-color: rgb(128, 0, 32); */
+}
+
+body,
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+.header-container{
+  /* display: flex; */
+  padding-left: 32px;
+  padding-right: 32px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  white-space: nowrap;
+}
+
+.header-container .row {
+  font-weight: bold;
+}
+
+#header-name p {
+  /* text-align: start; */
+  margin: auto;
+}
+
+#header-about p{
+  /* text-align: center; */
+  margin: auto;
+}
+
+#header-email {
+  /* text-align: end; */
+  /* margin: 0px 0px 0px 0px; */
+}
+
+.btn.btn-secondary {
+  background-color: var(--primary-color);
+  color: black;
+  border-color: var(--secondary-color);
+  padding-left: 16px;
+  padding-right: 16px;
+  font-weight: 600;
+  
+}
+.btn.btn-secondary:hover {
+  background-color: var(--secondary-color);
+  color: black;
+  border-color: var(--secondary-color);
+}
+
+.icon-copy {
+  width: 60px;
+  height: 60px;
+  background: url("assets/mail.svg") no-repeat center/contain;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-bottom: 11px;
+  margin-top: 0;
+  padding-top: 11px;
+  padding-bottom: 0px;
+  height: 80%;
+}
+
+.container-dark {
+  background-color: var(--primary-color);
+  /* background-color: transparent; */
+  border-color: black !important;
+  border-color: black;
+  color: #f8f9fa;
+  padding: 5rem 2rem;
+  width: calc(
+    100% + 1.6rem
+  ); /* 100% del ancho + padding izquierdo y derecho del contenedor padre */
+  margin-top: 11px;
+  margin-left: -0.8rem;
+  margin-right: -1rem; 
+  /* margin-bottom: 50px !important; */
+  border-bottom-left-radius: 10px; 
+  border-bottom-right-radius: 10px;
+}
+
+.hero-container .row {
+  text-align: left;
+  align-items: center;
+  padding: 22px 0px 11px;
+}
+
+#hero-img.col {
+  text-align: center;
+}
+
+.hero-info h1 {
+  font-family: "Archivo", sans-serif;
+  font-size: 80px;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.hero-info .my-info {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 450px;
+}
+
+#hero-img .img-fluid {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 140px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px;
+  position: absolute;
+  z-index: 1;
+  bottom: 150%;
+  left: 50%;
+  margin-left: -75px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip .tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #555 transparent transparent transparent;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
